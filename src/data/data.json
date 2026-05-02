@@ -1,0 +1,72 @@
+{
+    "name": "Subhadip Gorai",
+    "tagline": "Cinematic Storytelling Through Lens",
+    "projects": [
+        {
+            "title": "Wedding Story",
+            "slug": "wedding-story",
+            "category": "Wedding",
+            "cover": "/images/wedding1.jpeg",
+            "images": [
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg"
+            ]
+        },
+        {
+            "title": "Pre Wedding",
+            "slug": "pre-wedding",
+            "category": "Wedding",
+            "cover": "/images/prewed1.jpeg",
+            "images": [
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg"
+            ]
+        },
+        {
+            "title": "Modelling",
+            "slug": "modelling",
+            "category": "Events",
+            "cover": "/images/prewed1.jpeg",
+            "images": [
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg"
+            ]
+        },
+        {
+            "title": "Engagement",
+            "category": "Wedding",
+            "slug": "engagement",
+            "cover": "/images/prewed1.jpeg",
+            "images": [
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg"
+            ]
+        },
+        {
+            "title": "Maternity",
+            "category": "Events",
+            "slug": "maternity",
+            "cover": "/images/prewed1.jpeg",
+            "images": [
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg"
+            ]
+        },
+        {
+            "title": "Rice Ceremony",
+            "category": "Events",
+            "slug": "rice-ceremony",
+            "cover": "/images/prewed1.jpeg",
+            "images": [
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg",
+                "/images/wedding1.jpeg"
+            ]
+        }
+    ]
+}
